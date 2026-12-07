@@ -9,6 +9,8 @@
 #include "gui/messagebox.h"
 #include "qtlinq/qtlinq.h"
 
+#include <cstdlib>
+
 #include <QDir>
 #include <QSqlDriver>
 #include <QSqlResult>
