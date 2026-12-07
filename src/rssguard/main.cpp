@@ -12,6 +12,8 @@
 #include "network-web/webfactory.h"
 #include "services/abstract/label.h"
 
+#include <cstdlib>
+
 #if defined(ENABLE_MEDIAPLAYER_LIBMPV)
 #include <clocale>
 #endif
